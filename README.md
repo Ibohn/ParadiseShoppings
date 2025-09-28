@@ -1,1 +1,1 @@
-# ParadiseShoppings
+# coding-project-template
